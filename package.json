@@ -1,0 +1,19 @@
+{
+  "name": "invesier-streamkit",
+  "version": "1.0.0",
+  "description": "WebRTC Streaming SDK for multi-quality live streaming with simulcast - Built for Invesier",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["webrtc", "streaming", "simulcast", "sfu", "live-video"],
+  "author": "askar",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {},
+  "files": ["dist", "README.md"]
+}
